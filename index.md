@@ -11,7 +11,7 @@ My work specifically analyzes how South Korea, Japan, and Taiwan navigate the in
 
 ### Current
 * **Senior Research Specialist**, Asia Pacific Foundation of Canada (APFC)
-* **Honorary Research Fellow**, School of Public Policy and Global Affairs, UBC
+* **Honorary Research Associate**, School of Public Policy and Global Affairs, UBC
 
 
 
