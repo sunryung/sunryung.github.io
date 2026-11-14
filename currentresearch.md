@@ -14,7 +14,7 @@ Based on my doctoral dissertation, this book project examines how political elit
 
 ## Working Papers
 
-### Green Coalitions and Strategic Reorientation in Northeast Asia
+### Converging Green Strategies, Divergent Institutional Pathways: Green Transition in Korea, Japan, and Taiwan
 
 This article develops a comparative framework explaining variation in green industrial strategies across Korea, Japan, and Taiwan through the interaction of external shocks, elite paradigm shifts, and agenda-setting institutions.
 
