@@ -17,6 +17,7 @@ My policy research focuses on the political economy of energy transition, indust
 
 ## Policy Commentary and Analysis
 
+* [Canada-South Korea Critical Mineral Supply Chain Co-operation](https://www.asiapacific.ca/publication/canada-south-korea-critical-mineral-supply-chain-cooperation) - **APFC Report**, Nov. 2026.
 * [South Korea Wants the Full AI Stack. Canada Can Help](https://www.asiapacific.ca/publication/south-korea-wants-full-ai-stack-canada-can-help) - **APFC Dispatches**, Aug. 2026.
 * [Building Resilience: The Canada-Japan Rare Earths Supply Chain](https://www.asiapacific.ca/publication/building-resilience-canada-japan-rare-earths-supply-chain) - **Policy Magazines**, Aug. 2026.
 * [Canada and South Korea Need a Critical Minerals Partnership that Delivers](https://www.policymagazine.ca/canada-and-south-korea-need-a-critical-minerals-partnership-that-delivers/) - **Policy Magazines**, Aug. 2026.
