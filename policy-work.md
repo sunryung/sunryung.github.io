@@ -9,6 +9,7 @@ My policy research focuses on the political economy of energy transition, indust
 ## Policy Reports and Research Papers
 
 * Chinese Electric Vehicle Industry Going Global — **China Institute, University of Alberta** (forthcoming 2026).
+* [Canada-South Korea Critical Mineral Supply Chain Co-operation](https://www.asiapacific.ca/publication/canada-south-korea-critical-mineral-supply-chain-cooperation) - **APFC**, Nov. 2026.
 * [Canada–Republic of Korea Defense and Security Co-operation](https://www.asiapacific.ca/publication/backgrounder-canada-republic-korea-track-defence-and-security-cooperation) — **APFC**, Dec. 2025.
 * [Background Note on the 10th Anniversary of the Canada–Korea Free Trade Agreement](https://www.asiapacific.ca/publication/background-note-10th-anniversary-canada-korea-free-trade-agreement-2025) — **APFC**, Oct. 2025 (with Hyun Kim and Jeehye Kim).
 * [An Entrepreneurial State in Green Transition: Korea’s Energy Security and Canada–ROK Co-operation](https://www.cgai.ca/an_entrepreneurial_state_in_green_transition_koreas_energy_security_and_canada_rok_co_operation)” — **Canadian Global Affairs Institute (CGAI)**, Nov. 2023.
@@ -17,7 +18,6 @@ My policy research focuses on the political economy of energy transition, indust
 
 ## Policy Commentary and Analysis
 
-* [Canada-South Korea Critical Mineral Supply Chain Co-operation](https://www.asiapacific.ca/publication/canada-south-korea-critical-mineral-supply-chain-cooperation) - **APFC Report**, Nov. 2026.
 * [South Korea Wants the Full AI Stack. Canada Can Help](https://www.asiapacific.ca/publication/south-korea-wants-full-ai-stack-canada-can-help) - **APFC Dispatches**, Aug. 2026.
 * [Building Resilience: The Canada-Japan Rare Earths Supply Chain](https://www.asiapacific.ca/publication/building-resilience-canada-japan-rare-earths-supply-chain) - **Policy Magazines**, Aug. 2026.
 * [Canada and South Korea Need a Critical Minerals Partnership that Delivers](https://www.policymagazine.ca/canada-and-south-korea-need-a-critical-minerals-partnership-that-delivers/) - **Policy Magazines**, Aug. 2026.
