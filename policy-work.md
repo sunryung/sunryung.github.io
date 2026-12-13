@@ -8,7 +8,7 @@ My policy research focuses on the political economy of energy transition, indust
 
 ## Policy Reports and Research Papers
 
-* [Following the Value Chinese EV Partnerships Abroad and What they Mean for Canada](https://www.ualberta.ca/en/china-institute/policy-analysis-scholarship/scholarship/2026/ev.html) — **China Institute, University of Alberta**, Dec. 2026.
+* [Following the Value Chinese EV Partnerships Abroad and What they Mean for Canada](https://www.ualberta.ca/en/china-institute/policy-analysis-scholarship/scholarship/2026/ev.html) — **China Institute, University of Alberta**, Dec. 2026 (with Anton Malkin).
 * [Canada-South Korea Critical Mineral Supply Chain Co-operation](https://www.asiapacific.ca/publication/canada-south-korea-critical-mineral-supply-chain-cooperation) - **APFC**, Nov. 2026.
 * [Canada–Republic of Korea Defense and Security Co-operation](https://www.asiapacific.ca/publication/backgrounder-canada-republic-korea-track-defence-and-security-cooperation) — **APFC**, Dec. 2025.
 * [Background Note on the 10th Anniversary of the Canada–Korea Free Trade Agreement](https://www.asiapacific.ca/publication/background-note-10th-anniversary-canada-korea-free-trade-agreement-2025) — **APFC**, Oct. 2025 (with Hyun Kim and Jeehye Kim).
